@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+data/metrics_clean.csv
+models/*.joblib
+*_limpieza.xlsx
+*_limpio.csv
+*_reporte.csv
+.ipynb_checkpoints/

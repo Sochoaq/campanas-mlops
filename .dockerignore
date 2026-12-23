@@ -1,0 +1,7 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+models/*.joblib
+data/metrics_clean.csv
